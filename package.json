@@ -1,0 +1,19 @@
+{
+  "name": "prediction-market",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Turbo monorepo for prediction market applications",
+  "packageManager": "bun@latest",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "test": "turbo run test",
+    "type-check": "turbo run type-check"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  }
+}
